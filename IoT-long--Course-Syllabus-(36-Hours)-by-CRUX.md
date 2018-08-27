@@ -64,4 +64,4 @@ Hour : 7, 8, 9 <br>
 Discussion, Problem Solving , etc <br>
 Extra : EEPROM, PWM, Motor Control Theory, Servo Control Theory , etc
 
-Deep Sleep, ESP Now, BLE
+Deep Sleep, ESP Now, BLE, I2C, SPI, OTA
