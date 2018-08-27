@@ -4,8 +4,8 @@
 ### [www.cruxbd.com](https://www.cruxbd.com)
 Course Teacher : [Syed Razwanul Haque Nabil , Founder & CEO, CRUX](https://www.linkedin.com/in/nabilphysics/)
 
-Hadrdware : ESP32 Module, Project Board, Related Sensor, Wires , LED, Button , etc
-<br>Class : 1 (3 Hours)<br>
+Hadrdware : ESP32 Module, Project Board, Related Sensor, Wires , LED, Button , etc <br>
+## Class : 1 (3 Hours)<br>
 
 * What is IoT and its Use ?
 * ESP32 and the board description , Input-Output , etc 
@@ -14,29 +14,44 @@ Hadrdware : ESP32 Module, Project Board, Related Sensor, Wires , LED, Button , e
 * Brief Description about Arduino & Arduino IDE
 * Other platform to Develop ESP32 based board
 * Blinking Code Upload 
-
-Hour : 2
-
 * Programming Options for ESP32
-* Output and Input 
+* Description about Output and Input 
 * LED Output and Button Input
-* Serial Communication with PC
-* ESP32 Touch
-* Timer
+* Troubleshot a Practice <br>
 
-Hour : 3
+## Class : 2 (3 Hours)<br>
+* Discussion About Previous Class
+* Basic Knowledge about Circuit,PCB,Resistor, Capacitor, Transistor, Diode, Relay,LED, etc
+* ESP32 Board(Electronics) Analysis 
+* USB to Serial Converter , Voltage Level Conversion
+* Voltage regulator (Linear and Switch Mode)
+* Serial Communication with PC (Details. e.g. various event output and log)
+<br>
 
+## Class : 3 (3 Hours)<br>
+* Discussion About Previous Class
 * Control LED with Serial
-* Basic Electronics About ESP32 (Power , Voltage Level, Level Conversion ,etc)
+* ESP32 Touch 
+* Timer , Time
+* Hardware Interrupt(GPIO & Touch Interrupt) 
+* Watchdog Timer Basic
+
+## Class : 4 (3 Hours)<br>
+* Discussion About Previous Class 
 * OLED 
-* WiFI Station, Server , AP, Captive Portal 
 * WiFi Scan & connect
+* WiFI Station, Server , AP, Captive Portal 
+* WiFi Hotspot and Webserver to Control LED (Without Router)
+<br>
 
-Hour : 4
+## Class : 5 (3 Hours)<br>
 
-* ADC read, Potentiometer Read, Temp Read
-* Interrupt 
-* Reading Weather Data using API
+* Analog to Digital Converter(ADC) Read, Potentiometer Read, Temp Read
+* Voltage Reading using ADC
+* Reading ADC value using browser (Webserver , AJAX, HTML)
+* Internal Hall Sensor Data Read
+* Weather Data using Open Weather API
+<br>
 
 Hour : 5 , 6
 
@@ -49,3 +64,4 @@ Hour : 7, 8, 9 <br>
 Discussion, Problem Solving , etc <br>
 Extra : EEPROM, PWM, Motor Control Theory, Servo Control Theory , etc
 
+Deep Sleep, ESP Now, BLE
