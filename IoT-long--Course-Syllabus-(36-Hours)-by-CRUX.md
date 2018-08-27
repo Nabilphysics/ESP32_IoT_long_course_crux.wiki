@@ -40,7 +40,7 @@ Hadrdware : ESP32 Module, Project Board, Related Sensor, Wires , LED, Button , e
 * Discussion About Previous Class 
 * OLED 
 * WiFi Scan & connect
-* WiFI Station, Server , AP, Captive Portal 
+* WiFI Station, Server , AP, Captive Portal , HTTP request 
 * WiFi Hotspot and Webserver to Control LED (Without Router)
 <br>
 
