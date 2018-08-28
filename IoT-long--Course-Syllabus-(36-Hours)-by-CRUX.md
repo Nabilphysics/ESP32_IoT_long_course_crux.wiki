@@ -12,11 +12,11 @@ Hadrdware : ESP32 Module, Project Board, Related Sensor, Wires , LED, Button , e
 * CP210X Chip Install (if needed)
 * Download and Install Arduino & ESP32 
 * Brief Description about Arduino & Arduino IDE
-* Other platform to Develop ESP32 based board
+* Other platform to Develop ESP32 based module
 * Blinking Code Upload 
 * Programming Options for ESP32
 * Description about Output and Input 
-* LED Output and Button Input
+* LED Output and Button Input, Toggle
 * Troubleshot a Practice <br>
 
 ## Class : 2 (3 Hours)<br>
