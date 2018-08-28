@@ -1,9 +1,9 @@
-# Course Plan may slightly change during class 
 # CRUX Internet of Things (IoT) Long Course - 36  Hours 
-## Course Plan with LAB Class at CRUX
+# Course Plan with LAB Class at CRUX
 ### [www.cruxbd.com](https://www.cruxbd.com)
-Course Teacher : [Syed Razwanul Haque Nabil , Founder & CEO, CRUX](https://www.linkedin.com/in/nabilphysics/)
-
+Course Teacher : [Syed Razwanul Haque Nabil , Founder & CEO, CRUX](https://www.linkedin.com/in/nabilphysics/)<br>
+**For Admission Contact : +88017 3838 7676** <br>
+ Course Plan may slightly change during class <br>
 Hadrdware : ESP32 Module, Project Board, Related Sensor, Wires , LED, Button , etc <br>
 ## Class : 1 (3 Hours)<br>
 
@@ -81,13 +81,15 @@ Hadrdware : ESP32 Module, Project Board, Related Sensor, Wires , LED, Button , e
 * Deep Sleep
 <br>
 
-## Class : 10 (3 Hours)<br>
+## Class : 10 (3 Hours) <br>
 * Discussion About Previous Class 
 * Ticker, ESP32 SD Card 
 * Project : Making a weight meter and send data to server
 <br>
-## Class : 11 (3 Hours)<br>
+
+## Class : 11 (3 Hours)  <br>
 * Practice and Discussion
+<br>
 
 ## Class : 12 (3 Hours)<br>
 * Practice and Discussion
