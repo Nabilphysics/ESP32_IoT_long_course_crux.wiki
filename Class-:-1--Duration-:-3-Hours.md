@@ -106,6 +106,7 @@ Teacher Will Explain . <br>
 
 ## Other platform to Develop ESP32 based module: <br>
 [http://esp32.net](http://esp32.net) <br>
+[https://openhomeautomation.net/getting-started-esp32](https://openhomeautomation.net/getting-started-esp32) <br>
 
 ## Blinking Code Upload : <br>
 Attach LED with a 1K resistor . If your module have built-in LED than make sure you enter the right GPIO(General Purpose Input Output) Pin. Now copy and paste code and upload to board. 
