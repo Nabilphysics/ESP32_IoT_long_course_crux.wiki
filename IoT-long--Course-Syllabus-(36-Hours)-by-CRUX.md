@@ -1,4 +1,4 @@
-# Not Completed Yet
+# Course Plan may slightly change during class 
 # CRUX Internet of Things (IoT) Long Course - 36  Hours 
 ## Course Plan with LAB Class at CRUX
 ### [www.cruxbd.com](https://www.cruxbd.com)
@@ -45,7 +45,7 @@ Hadrdware : ESP32 Module, Project Board, Related Sensor, Wires , LED, Button , e
 <br>
 
 ## Class : 5 (3 Hours)<br>
-
+* Discussion About Previous Class 
 * Analog to Digital Converter(ADC) Read, Potentiometer Read, Temp Read
 * Voltage Reading using ADC
 * Reading ADC value using browser (Webserver , AJAX, HTML)
@@ -53,15 +53,47 @@ Hadrdware : ESP32 Module, Project Board, Related Sensor, Wires , LED, Button , e
 * Weather Data using Open Weather API
 <br>
 
-Hour : 5 , 6
+## Class : 6 (3 Hours)<br>
+* Discussion About Previous Class 
+* ESP32 Classical Bluetooth Communication 
+* Control GPIO using Bluetooth 
+* BLE (Bluetooth Low Energy)
+<br>
 
+## Class : 7 (3 Hours)<br>
+* Discussion About Previous Class 
+* EEPROM 
+* OTA
+* Motor Control Theory
+<br>
+
+## Class : 8 (3 Hours)<br>
+* Discussion About Previous Class 
+* PWM, Servo Control Theory 
 * MQTT 
-* WiFI Manager & Smart Config
 * Making a Complete Project to Control 3 LED using Adafruit IoT
-* Bluetooth Example
+<br>
 
-Hour : 7, 8, 9 <br>
-Discussion, Problem Solving , etc <br>
-Extra : EEPROM, PWM, Motor Control Theory, Servo Control Theory , etc
+## Class : 9 (3 Hours)<br>
+* Discussion About Previous Class 
+* ESP Now
+* I2C, SPI  
+* Deep Sleep
+<br>
 
-Deep Sleep, ESP Now, BLE, I2C, SPI, OTA
+## Class : 10 (3 Hours)<br>
+* Discussion About Previous Class 
+* Ticker, ESP32 SD Card 
+* Project : Making a weight meter and send data to server
+<br>
+## Class : 11 (3 Hours)<br>
+* Practice and Discussion
+
+## Class : 12 (3 Hours)<br>
+* Practice and Discussion
+<br>
+
+Thanks for your time. Please make a better world using IoT.
+CRUX
+
+
