@@ -105,6 +105,7 @@ Teacher Will Explain . <br>
 [https://learn.sparkfun.com/tutorials/what-is-an-arduino](https://learn.sparkfun.com/tutorials/what-is-an-arduino) <br>
 
 ## Other platform to Develop ESP32 based module: <br>
+[http://docs.platformio.org/en/latest/ide/vscode.html](http://docs.platformio.org/en/latest/ide/vscode.html)
 [http://esp32.net](http://esp32.net) <br>
 [https://openhomeautomation.net/getting-started-esp32](https://openhomeautomation.net/getting-started-esp32) <br>
 
