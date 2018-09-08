@@ -27,9 +27,16 @@
 [https://www.youtube.com/watch?v=NgwXkUt3XxQ](https://www.youtube.com/watch?v=NgwXkUt3XxQ) <br>
 [https://www.electronics-tutorials.ws/inductor/inductor.html](https://www.electronics-tutorials.ws/inductor/inductor.html) <br>
 [https://en.wikipedia.org/wiki/Inductor](https://en.wikipedia.org/wiki/Inductor) <br>
-**Transistor:**  <br>
 **Diode:**  <br>
+
 **LED :** <br>
+**Transistor:**  <br>
+[https://learn.sparkfun.com/tutorials/transistors/introduction](https://learn.sparkfun.com/tutorials/transistors/introduction) <br>
+[https://learn.sparkfun.com/tutorials/transistors](https://learn.sparkfun.com/tutorials/transistors) <br>
+[https://www.electronics-tutorials.ws/transistor/tran_2.html](https://www.electronics-tutorials.ws/transistor/tran_2.html) <br>
+[https://www.tutorialspoint.com/transistor/index.asp](https://www.tutorialspoint.com/transistor/index.asp) <br>
+
+
 **Relay:**  <br>
 **MOSFET :** <br>
 
