@@ -28,17 +28,23 @@
 [https://www.electronics-tutorials.ws/inductor/inductor.html](https://www.electronics-tutorials.ws/inductor/inductor.html) <br>
 [https://en.wikipedia.org/wiki/Inductor](https://en.wikipedia.org/wiki/Inductor) <br>
 **Diode:**  <br>
-
+[https://www.fluke.com/en/learn/best-practices/measurement-basics/electricity/what-is-a-diode](https://www.fluke.com/en/learn/best-practices/measurement-basics/electricity/what-is-a-diode)  <br>
+[https://learn.sparkfun.com/tutorials/diodes](https://learn.sparkfun.com/tutorials/diodes) <br>
 **LED :** <br>
+[https://www.ledsmagazine.com/articles/2004/01/what-is-an-led.html](https://www.ledsmagazine.com/articles/2004/01/what-is-an-led.html)  <br>
+
 **Transistor:**  <br>
 [https://learn.sparkfun.com/tutorials/transistors/introduction](https://learn.sparkfun.com/tutorials/transistors/introduction) <br>
 [https://learn.sparkfun.com/tutorials/transistors](https://learn.sparkfun.com/tutorials/transistors) <br>
 [https://www.electronics-tutorials.ws/transistor/tran_2.html](https://www.electronics-tutorials.ws/transistor/tran_2.html) <br>
 [https://www.tutorialspoint.com/transistor/index.asp](https://www.tutorialspoint.com/transistor/index.asp) <br>
 
-
 **Relay:**  <br>
-**MOSFET :** <br>
+[https://circuitdigest.com/article/relay-working-types-operation-applications](https://circuitdigest.com/article/relay-working-types-operation-applications) <br>
 
+**MOSFET :** <br>
+[https://www.elprocus.com/mosfet-as-a-switch-circuit-diagram-free-circuits/](https://www.elprocus.com/mosfet-as-a-switch-circuit-diagram-free-circuits/) <br>
+**Schematic of ESP32 based Module :**  <br>
+[https://www.tindie.com/products/microwavemont/esp32-monster-board-ether-can-oled-all-in-one/](https://www.tindie.com/products/microwavemont/esp32-monster-board-ether-can-oled-all-in-one/)
 
 
