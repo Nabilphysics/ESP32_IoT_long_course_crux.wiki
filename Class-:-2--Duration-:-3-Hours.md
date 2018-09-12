@@ -36,7 +36,7 @@
 **Transistor:**  <br>
 [https://learn.sparkfun.com/tutorials/transistors/introduction](https://learn.sparkfun.com/tutorials/transistors/introduction) <br>
 [https://learn.sparkfun.com/tutorials/transistors](https://learn.sparkfun.com/tutorials/transistors) <br>
-[NPN](https://www.electronics-tutorials.ws/transistor/tran_2.html)
+[NPN](https://www.electronics-tutorials.ws/transistor/tran_2.html) <br>
 [PNP Transistor](https://www.electronics-tutorials.ws/transistor/tran_3.html) <br>
 [https://www.tutorialspoint.com/transistor/index.asp](https://www.tutorialspoint.com/transistor/index.asp) <br>
 
@@ -53,4 +53,14 @@
 <br>
 Voltage level conversion means convert a voltage level to another voltage level to establish safe communication or give a circuit desired power. If we want to establish a communication between 3.3V ESP32 with Arduino UNO which is 5V compatible we have use a voltage level converter. <br>
 ![](https://github.com/Nabilphysics/esp32_IoT_short_course_CRUX/blob/master/image/voltagelevelconverter.jpg)
- 
+<br>
+## Voltage regulator (Linear and Switch Mode):   <br>
+[https://en.wikipedia.org/wiki/Linear_regulator](https://en.wikipedia.org/wiki/Linear_regulator) <br>
+**Linear Voltage Regulator :** <br>
+In electronics, a linear regulator is a system used to maintain a steady voltage. The resistance of the regulator varies in accordance with the load resulting in a constant output voltage. The regulating device is made to act like a variable resistor, continuously adjusting a voltage divider network to maintain a constant output voltage and continually dissipating the difference between the input and regulated voltages as waste heat. <br>
+
+**Switch Mode Voltage Regulator :** <br>
+a switching regulator uses an active device that switches on and off to maintain an average value of output. Because the regulated voltage of a linear regulator must always be lower than input voltage, efficiency is limited and the input voltage must be high enough to always allow the active device to drop some voltage.<br>
+
+## Serial Communication with PC: <br>
+Teacher will show practically. 
