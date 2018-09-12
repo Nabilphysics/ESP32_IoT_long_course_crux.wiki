@@ -51,5 +51,5 @@
 [https://www.teachmemicro.com/arduino-usb-serial-converter/](https://www.teachmemicro.com/arduino-usb-serial-converter/)
 <br>
 Voltage level conversion means convert a voltage level to another voltage level to establish safe communication or give a circuit desired power. If we want to establish a communication between 3.3V ESP32 with Arduino UNO which is 5V compatible we have use a voltage level converter. <br>
-![](https://www.google.com/search?q=voltage+level+converter&client=opera&source=lnms&tbm=isch&sa=X&ved=0ahUKEwiNpvPW4LXdAhXMQI8KHSkvCAYQ_AUICigB&biw=1205&bih=570#imgrc=XpqkDn-0lrgSmM:)
+![](https://github.com/Nabilphysics/esp32_IoT_short_course_CRUX/blob/master/image/voltagelevelconverter.jpg)
  
