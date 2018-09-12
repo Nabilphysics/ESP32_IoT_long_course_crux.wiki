@@ -36,7 +36,8 @@
 **Transistor:**  <br>
 [https://learn.sparkfun.com/tutorials/transistors/introduction](https://learn.sparkfun.com/tutorials/transistors/introduction) <br>
 [https://learn.sparkfun.com/tutorials/transistors](https://learn.sparkfun.com/tutorials/transistors) <br>
-[https://www.electronics-tutorials.ws/transistor/tran_2.html](https://www.electronics-tutorials.ws/transistor/tran_2.html) <br>
+[NPN](https://www.electronics-tutorials.ws/transistor/tran_2.html)
+[PNP Transistor](https://www.electronics-tutorials.ws/transistor/tran_3.html) <br>
 [https://www.tutorialspoint.com/transistor/index.asp](https://www.tutorialspoint.com/transistor/index.asp) <br>
 
 **Relay:**  <br>
