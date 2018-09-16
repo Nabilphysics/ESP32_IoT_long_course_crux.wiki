@@ -55,7 +55,8 @@ void loop() {
   
 }
 ```
-
+<br>
+Now open Serial Plotter from Tools menu and see the graph. <br>
 **Control LED with Serial** : <br>
 Now we ll control LED with serial monitor. When we will enter H or h led will HIGH and when we will enter L or l led will be LOW. <br> 
 (Teacher Will Explain)<br>
