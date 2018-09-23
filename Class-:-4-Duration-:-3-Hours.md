@@ -3,9 +3,9 @@
 * OLED 
 * WiFi Scan & connect
 * WiFI Station, Server , AP, Captive Portal , HTTP request 
-* WiFi Hotspot and Webserver to Control LED (Without Router)
-<br>
-## OLED <br>
+* WiFi Hotspot and Webserver to Control LED (Without Router)<br>
+ 
+## OLED : 
 
 Step 1 : Download Library from Library manager
 Step 2 : Upload the code
@@ -121,8 +121,7 @@ void loop() {
   delay(1000);
 }
 ```
-<br>
-## WiFi Scan & connect
+## WiFi Scan & connect :   
 From ESP32 Example you will find basic demo code for WiFi scan and connect to a SSID.<br>
 First it will disconnect from WiFi network if connected than it will scan . WiFi.scanNetworks() will return number of SSID available . WiFi.SSID() will return SSID and WiFi.RSSI() will return RF strength of this particular SSID.<br>
 
@@ -178,7 +177,8 @@ void loop()
     delay(5000);
 }
 ```
-**Connect to a Specific SSID : ** <br>
+**Connect to a Specific SSID** 
+<br>
 If you want to give multiple SSID and Password and let ESP32 to choose which to connect based on WiFI Signal strength than you have to implement WiFi Multi. It will be covered in 30 Hours course or see the example in Arduino IDE
 ```
 /*
