@@ -1,10 +1,13 @@
 ## Class : 4 (3 Hours)<br>
 * Discussion About Previous Class 
+* I2C Communication
 * OLED 
 * WiFi Scan & connect
 * WiFI Station, Server , AP, Captive Portal , HTTP request 
 * WiFi Hotspot and Webserver to Control LED (Without Router)<br>
- 
+## i2C Communication:<br>
+[https://www.totalphase.com/blog/2016/08/advantages-limitations-i2c-communication/](https://www.totalphase.com/blog/2016/08/advantages-limitations-i2c-communication/) <br>
+  
 ## OLED : 
 
 Step 1 : Download Library from Library manager
