@@ -29,18 +29,7 @@ and other operations, such as inquiry, page, and secure simple-pairing, and ther
 – Enhanced power control<br>
 – Ping
 <br>
-**• Bluetooth Low Energy**
 
-– Advertising<br>
-– Scanning<br>
-– Simultaneous advertising and scanning<br>
-– Multiple connections<br>
-– Asynchronous data reception and transmission<br>
-– Adaptive Frequency Hopping and Channel assessment<br>
-– Connection parameter update<br>
-– Data Length Extension<br>
-– Link Layer Encryption<br>
-– LE Ping<br>
 
 Example Code : From Arduino IDE Open and Upload > File > Examples > BluetoothSerial > SerialToSerialBT<br>
 Teacher will explain code and above stuff. 
@@ -119,3 +108,17 @@ void loop() {
 **Step 2:** Download Android App [Bluetooth Terminal Android App](https://play.google.com/store/apps/details?id=project.bluetoothterminal) <br>
 **Step 3:** Open App than Scan and Connect with ESP32 . Now Send H or h for LED HIGH and l or L for LED LOW.<br>
 **Step 4:** Make some cool project like ESP32 Bluetooth Controlled Car/Robot<br>
+**• Bluetooth Low Energy**
+
+– Advertising<br>
+– Scanning<br>
+– Simultaneous advertising and scanning<br>
+– Multiple connections<br>
+– Asynchronous data reception and transmission<br>
+– Adaptive Frequency Hopping and Channel assessment<br>
+– Connection parameter update<br>
+– Data Length Extension<br>
+– Link Layer Encryption<br>
+– LE Ping<br>
+
+[https://www.instructables.com/id/ESP32-BLE-Android-App-Arduino-IDE-AWESOME/](https://www.instructables.com/id/ESP32-BLE-Android-App-Arduino-IDE-AWESOME/)
