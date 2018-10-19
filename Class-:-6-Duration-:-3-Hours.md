@@ -122,3 +122,4 @@ void loop() {
 – LE Ping<br>
 
 [https://www.instructables.com/id/ESP32-BLE-Android-App-Arduino-IDE-AWESOME/](https://www.instructables.com/id/ESP32-BLE-Android-App-Arduino-IDE-AWESOME/)
+[https://randomnerdtutorials.com/esp32-bluetooth-low-energy-ble-arduino-ide/](https://randomnerdtutorials.com/esp32-bluetooth-low-energy-ble-arduino-ide/)
