@@ -1,4 +1,4 @@
-# Welcome to the IoT Long Course Wiki.
+# Welcome to the IoT Long Course with ESP32 Wiki.
 
 See classes on the Right Side. 
 
