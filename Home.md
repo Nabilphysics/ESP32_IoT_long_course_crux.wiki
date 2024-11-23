@@ -1,1 +1,5 @@
-Welcome to the IoT_long_course_crux wiki!
+# Welcome to the IoT Long Course Wiki.
+
+See classes on the Right Side. 
+
+
